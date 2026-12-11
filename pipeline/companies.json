@@ -1,0 +1,12 @@
+[
+  {"name": "John Keells Holdings", "ticker": "JKH.N0000", "sector": "Conglomerates"},
+  {"name": "Hayleys", "ticker": "HAYL.N0000", "sector": "Conglomerates"},
+  {"name": "Hemas Holdings", "ticker": "HHL.N0000", "sector": "Conglomerates"},
+  {"name": "Commercial Bank of Ceylon", "ticker": "COMB.N0000", "sector": "Banking"},
+  {"name": "Hatton National Bank", "ticker": "HNB.N0000", "sector": "Banking"},
+  {"name": "Sampath Bank", "ticker": "SAMP.N0000", "sector": "Banking"},
+  {"name": "Dialog Axiata", "ticker": "DIAL.N0000", "sector": "Telecom"},
+  {"name": "Ceylon Tobacco Company", "ticker": "CTC.N0000", "sector": "Consumer and manufacturing"},
+  {"name": "Lanka IOC", "ticker": "LIOC.N0000", "sector": "Consumer and manufacturing"},
+  {"name": "LOLC Holdings", "ticker": "LOLC.N0000", "sector": "Diversified finance"}
+]

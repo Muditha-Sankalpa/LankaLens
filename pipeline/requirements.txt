@@ -1,0 +1,6 @@
+pdfplumber
+camelot-py
+pandas
+psycopg[binary]
+python-dotenv
+requests

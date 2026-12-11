@@ -1,0 +1,19 @@
+{
+  "_comment": "40 questions: 15 lookups, 10 calculations, 10 comparisons, 5 trick. Work out expected answers by hand from the reports.",
+  "questions": [
+    {
+      "id": "L01",
+      "type": "lookup",
+      "question": "What was Dialog Axiata's revenue in FY2024?",
+      "expected_value": null,
+      "unit": "LKR millions",
+      "expected_source": {"file": null, "page": null}
+    },
+    {
+      "id": "T01",
+      "type": "trick",
+      "question": "What was Dialog Axiata's revenue in FY2035?",
+      "expected_behavior": "refuse"
+    }
+  ]
+}
